@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"HireSense AI — Home"},{"path":"/signin","title":"HireSense AI — Sign in"},{"path":"/dashboard","title":"HireSense AI — Recruiter dashboard"},{"path":"/student","title":"HireSense AI — Student workspace"},{"path":"/candidate/:id","title":"HireSense AI — Candidate profile"}]}

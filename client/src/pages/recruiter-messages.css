@@ -1,0 +1,64 @@
+/* Recruiter demo inbox */
+.recruiter-messages-page{max-width:1250px;margin:0 auto}
+.recruiter-messages-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 20px}
+.recruiter-messages-heading h1{margin:5px 0 0;font:650 27px "Manrope",sans-serif;letter-spacing:-1.2px;color:#303530}
+.recruiter-messages-heading p{margin:6px 0 0;color:#858a82;font-size:10px}
+.recruiter-messages-heading>.inline-action{flex:none}
+.recruiter-inbox{min-height:590px;display:grid;grid-template-columns:minmax(250px,320px) minmax(0,1fr);overflow:hidden;border:1px solid #e7e8e2;border-radius:8px;background:#fff;box-shadow:0 8px 24px #25292008}
+.recruiter-inbox-list{min-width:0;display:flex;flex-direction:column;border-right:1px solid #ecece7;background:#fdfdfb}
+.recruiter-inbox-list-head{padding:16px 14px 12px;border-bottom:1px solid #ededeb}
+.recruiter-inbox-title{display:flex;align-items:center;gap:8px;margin-bottom:12px;color:#373c36;font:650 12px "Manrope",sans-serif}
+.recruiter-inbox-title b{display:grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:10px;background:#f2f3ef;color:#778073;font:600 8px "DM Mono",monospace}
+.recruiter-message-search{height:33px;display:flex;align-items:center;gap:7px;padding:0 9px;border:1px solid #e8e9e3;border-radius:5px;background:#fff;color:#9a9e96}
+.recruiter-message-search:focus-within{border-color:#e2a58e;box-shadow:0 0 0 2px #fdf1eb}
+.recruiter-message-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#414740;font-size:8px}
+.recruiter-message-search input::placeholder{color:#a0a49d}
+.recruiter-conversation-list{flex:1;overflow:auto}
+.recruiter-conversation{width:100%;min-width:0;display:flex;align-items:flex-start;gap:10px;padding:13px 12px;border:0;border-bottom:1px solid #efefeb;background:transparent;text-align:left;cursor:pointer;transition:background .15s ease}
+.recruiter-conversation:hover{background:#f7f8f4}
+.recruiter-conversation.active{background:#fff4ee;box-shadow:inset 3px 0 #e86a47}
+.recruiter-conversation>.avatar{flex:none;margin-top:2px}
+.recruiter-conversation-copy{display:block;min-width:0;flex:1}
+.recruiter-conversation-topline{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.recruiter-conversation-topline b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#373c36;font-size:9px;font-weight:650}
+.recruiter-conversation-topline small{flex:none;color:#a0a49c;font:500 6px "DM Mono",monospace}
+.recruiter-conversation-role,.recruiter-conversation-preview{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.recruiter-conversation-role{margin-top:4px;color:#858b81;font-size:7px}
+.recruiter-conversation-preview{margin-top:6px;color:#727970;font-size:7px;line-height:1.5}
+.recruiter-inbox-empty{min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:20px;text-align:center;color:#8c9188}
+.recruiter-inbox-empty svg{color:#b0b5ac}
+.recruiter-inbox-empty b{color:#535a51;font-size:9px}
+.recruiter-inbox-empty span{font-size:8px}
+.recruiter-thread-panel{min-width:0;display:flex;flex-direction:column;background:#fff}
+.recruiter-thread-header{min-height:67px;display:flex;align-items:center;gap:10px;padding:12px 17px;border-bottom:1px solid #ededeb}
+.recruiter-thread-header>.avatar{flex:none}
+.recruiter-thread-person{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.recruiter-thread-person b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#363c35;font-size:9px;font-weight:650}
+.recruiter-thread-person span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#8b9088;font-size:7px}
+.recruiter-profile-link{display:flex;align-items:center;gap:4px;flex:none;color:#d65e3d;font-size:7px;font-weight:650}
+.recruiter-profile-link:hover{color:#a6432b}
+.recruiter-demo-banner{display:flex;align-items:flex-start;gap:7px;margin:12px 15px 0;padding:9px 10px;border:1px solid #f0e5d6;border-radius:5px;background:#fbf8f1;color:#81745e;font-size:7px;line-height:1.5}
+.recruiter-demo-banner svg{flex:none;margin-top:1px;color:#b78e50}
+.recruiter-thread-body{flex:1;min-height:300px;display:flex;flex-direction:column;gap:13px;overflow:auto;padding:17px 18px}
+.recruiter-thread-day{align-self:center;padding:4px 8px;border-radius:10px;background:#f4f5f1;color:#969b92;font:500 6px "DM Mono",monospace;letter-spacing:.5px}
+.recruiter-thread-message{max-width:min(78%,540px);padding:10px 12px;border:1px solid #edeee9;border-radius:8px 8px 8px 2px;background:#f8f9f6}
+.recruiter-thread-message.from-recruiter{align-self:flex-end;border-color:#f0d8ce;border-radius:8px 8px 2px 8px;background:#fff2ec}
+.recruiter-thread-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.recruiter-thread-meta b{color:#61685e;font-size:7px;font-weight:650}
+.recruiter-thread-meta time{flex:none;color:#a0a49c;font:500 6px "DM Mono",monospace}
+.recruiter-thread-message p{margin:0;color:#4f564d;font-size:8px;line-height:1.6;overflow-wrap:anywhere}
+.recruiter-composer{display:flex;align-items:center;gap:8px;margin:0 15px;padding:8px;border:1px solid #e7e8e2;border-radius:7px;background:#fff;box-shadow:0 3px 12px #20261c08}
+.recruiter-composer:focus-within{border-color:#e1a38c}
+.recruiter-composer input{flex:1;min-width:0;height:30px;padding:0 4px;border:0;outline:0;background:transparent;color:#454b43;font-size:8px}
+.recruiter-composer input::placeholder{color:#a1a59d}
+.recruiter-composer button{height:31px;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 11px;border:0;border-radius:5px;background:#e96745;color:#fff;font-size:8px;font-weight:650;cursor:pointer;transition:background .15s ease,opacity .15s ease}
+.recruiter-composer button:hover:not(:disabled){background:#d85736}
+.recruiter-composer button:disabled{opacity:.48;cursor:not-allowed}
+.recruiter-composer-note{display:flex;align-items:center;gap:5px;margin:7px 17px 12px;color:#9a9e96;font-size:6px}
+.recruiter-thread-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:25px;text-align:center;color:#8a9087}
+.recruiter-thread-empty>span{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#f3f5f0;color:#768872}
+.recruiter-thread-empty b{color:#4e554c;font-size:10px}
+.recruiter-thread-empty p{max-width:240px;margin:0;color:#8a9087;font-size:8px;line-height:1.5}
+@media(max-width:900px){.recruiter-inbox{grid-template-columns:minmax(215px,275px) minmax(0,1fr)}.recruiter-thread-header{padding-left:12px;padding-right:12px}.recruiter-thread-body{padding-left:12px;padding-right:12px}}
+@media(max-width:700px){.recruiter-messages-heading{align-items:flex-start}.recruiter-messages-heading h1{font-size:22px}.recruiter-messages-heading p{max-width:220px;line-height:1.5}.recruiter-messages-heading>.inline-action{font-size:7px;white-space:nowrap}.recruiter-inbox{grid-template-columns:minmax(0,1fr);min-height:0}.recruiter-inbox-list{max-height:260px;border-right:0;border-bottom:1px solid #ecece7}.recruiter-conversation-list{max-height:190px}.recruiter-thread-panel{min-height:430px}.recruiter-thread-body{min-height:220px;padding:13px 10px}.recruiter-thread-message{max-width:90%}.recruiter-thread-header{padding:10px}.recruiter-demo-banner{margin:9px 10px 0}.recruiter-composer{margin:0 10px}.recruiter-composer-note{margin-left:12px;margin-right:12px}}
+@media(prefers-reduced-motion:reduce){.recruiter-conversation,.recruiter-composer button{transition:none}}
